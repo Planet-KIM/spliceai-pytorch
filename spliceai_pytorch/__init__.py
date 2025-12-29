@@ -1,1 +1,3 @@
 from spliceai_pytorch.spliceai_pytorch import SpliceAI
+from spliceai_pytorch.spliceai_pytorch2 import SpliceAI2
+

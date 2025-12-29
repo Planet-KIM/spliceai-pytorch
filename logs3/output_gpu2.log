@@ -1,0 +1,411 @@
+Epoch 1/100
+Val loss: 0.0013, topk_acc: 0.5033, topk_don: 0.5616, auprc_acc: 0.5133, auprc_don: 0.5868
+Test loss: 0.0014, topk_acc: 0.5166, topk_don: 0.5685, auprc_acc: 0.5323, auprc_don: 0.5973
+Best model updated at epoch 1 with val_loss: 0.0013
+Epoch time: 9635.05 seconds
+Epoch 2/100
+Val loss: 0.0009, topk_acc: 0.6964, topk_don: 0.7233, auprc_acc: 0.7656, auprc_don: 0.7999
+Test loss: 0.0009, topk_acc: 0.7076, topk_don: 0.7274, auprc_acc: 0.7812, auprc_don: 0.8065
+Best model updated at epoch 2 with val_loss: 0.0009
+Epoch time: 9731.19 seconds
+Epoch 3/100
+Val loss: 0.0008, topk_acc: 0.7177, topk_don: 0.7325, auprc_acc: 0.7926, auprc_don: 0.8107
+Test loss: 0.0009, topk_acc: 0.7250, topk_don: 0.7323, auprc_acc: 0.8044, auprc_don: 0.8141
+Best model updated at epoch 3 with val_loss: 0.0008
+Epoch time: 9672.38 seconds
+Epoch 4/100
+Val loss: 0.0006, topk_acc: 0.7309, topk_don: 0.7476, auprc_acc: 0.8083, auprc_don: 0.8299
+Test loss: 0.0008, topk_acc: 0.7358, topk_don: 0.7478, auprc_acc: 0.8183, auprc_don: 0.8319
+Best model updated at epoch 4 with val_loss: 0.0006
+Epoch time: 9776.91 seconds
+Epoch 5/100
+Val loss: 0.0006, topk_acc: 0.7454, topk_don: 0.7590, auprc_acc: 0.8281, auprc_don: 0.8435
+Test loss: 0.0007, topk_acc: 0.7482, topk_don: 0.7581, auprc_acc: 0.8354, auprc_don: 0.8448
+Best model updated at epoch 5 with val_loss: 0.0006
+Epoch time: 9791.06 seconds
+Epoch 6/100
+Val loss: 0.0006, topk_acc: 0.7430, topk_don: 0.7597, auprc_acc: 0.8239, auprc_don: 0.8438
+Test loss: 0.0007, topk_acc: 0.7476, topk_don: 0.7611, auprc_acc: 0.8321, auprc_don: 0.8474
+Epoch time: 9916.73 seconds
+Epoch 7/100
+Val loss: 0.0006, topk_acc: 0.7415, topk_don: 0.7570, auprc_acc: 0.8248, auprc_don: 0.8412
+Test loss: 0.0007, topk_acc: 0.7471, topk_don: 0.7593, auprc_acc: 0.8320, auprc_don: 0.8455
+Epoch time: 9790.96 seconds
+Epoch 8/100
+Val loss: 0.0006, topk_acc: 0.7469, topk_don: 0.7652, auprc_acc: 0.8316, auprc_don: 0.8501
+Test loss: 0.0007, topk_acc: 0.7548, topk_don: 0.7677, auprc_acc: 0.8420, auprc_don: 0.8541
+Best model updated at epoch 8 with val_loss: 0.0006
+Epoch time: 9785.88 seconds
+Epoch 9/100
+Val loss: 0.0006, topk_acc: 0.7501, topk_don: 0.7676, auprc_acc: 0.8349, auprc_don: 0.8539
+Test loss: 0.0007, topk_acc: 0.7558, topk_don: 0.7703, auprc_acc: 0.8436, auprc_don: 0.8580
+Best model updated at epoch 9 with val_loss: 0.0006
+Epoch time: 9812.77 seconds
+Epoch 10/100
+Val loss: 0.0006, topk_acc: 0.7516, topk_don: 0.7686, auprc_acc: 0.8359, auprc_don: 0.8548
+Test loss: 0.0007, topk_acc: 0.7565, topk_don: 0.7689, auprc_acc: 0.8429, auprc_don: 0.8587
+Best model updated at epoch 10 with val_loss: 0.0006
+Epoch time: 9908.65 seconds
+Epoch 11/100
+Val loss: 0.0006, topk_acc: 0.7491, topk_don: 0.7657, auprc_acc: 0.8343, auprc_don: 0.8531
+Test loss: 0.0007, topk_acc: 0.7563, topk_don: 0.7686, auprc_acc: 0.8437, auprc_don: 0.8592
+Epoch time: 9983.69 seconds
+Epoch 12/100
+Val loss: 0.0006, topk_acc: 0.7480, topk_don: 0.7660, auprc_acc: 0.8326, auprc_don: 0.8524
+Test loss: 0.0007, topk_acc: 0.7518, topk_don: 0.7655, auprc_acc: 0.8384, auprc_don: 0.8547
+Epoch time: 10019.05 seconds
+Epoch 13/100
+Val loss: 0.0005, topk_acc: 0.7568, topk_don: 0.7714, auprc_acc: 0.8422, auprc_don: 0.8581
+Test loss: 0.0007, topk_acc: 0.7625, topk_don: 0.7736, auprc_acc: 0.8503, auprc_don: 0.8639
+Best model updated at epoch 13 with val_loss: 0.0005
+Epoch time: 10046.60 seconds
+Epoch 14/100
+Val loss: 0.0006, topk_acc: 0.7586, topk_don: 0.7727, auprc_acc: 0.8455, auprc_don: 0.8584
+Test loss: 0.0007, topk_acc: 0.7648, topk_don: 0.7736, auprc_acc: 0.8543, auprc_don: 0.8633
+Epoch time: 9955.82 seconds
+Epoch 15/100
+Val loss: 0.0006, topk_acc: 0.7520, topk_don: 0.7673, auprc_acc: 0.8388, auprc_don: 0.8534
+Test loss: 0.0007, topk_acc: 0.7606, topk_don: 0.7695, auprc_acc: 0.8491, auprc_don: 0.8597
+Epoch time: 10000.00 seconds
+Epoch 16/100
+Val loss: 0.0005, topk_acc: 0.7611, topk_don: 0.7779, auprc_acc: 0.8479, auprc_don: 0.8627
+Test loss: 0.0007, topk_acc: 0.7680, topk_don: 0.7784, auprc_acc: 0.8559, auprc_don: 0.8671
+Best model updated at epoch 16 with val_loss: 0.0005
+Epoch time: 9890.77 seconds
+Epoch 17/100
+Val loss: 0.0006, topk_acc: 0.7551, topk_don: 0.7709, auprc_acc: 0.8419, auprc_don: 0.8567
+Test loss: 0.0007, topk_acc: 0.7631, topk_don: 0.7713, auprc_acc: 0.8516, auprc_don: 0.8624
+Epoch time: 10055.84 seconds
+Epoch 18/100
+Val loss: 0.0006, topk_acc: 0.7557, topk_don: 0.7711, auprc_acc: 0.8420, auprc_don: 0.8569
+Test loss: 0.0007, topk_acc: 0.7629, topk_don: 0.7725, auprc_acc: 0.8508, auprc_don: 0.8624
+Epoch time: 9943.84 seconds
+Epoch 19/100
+Val loss: 0.0006, topk_acc: 0.7597, topk_don: 0.7724, auprc_acc: 0.8461, auprc_don: 0.8601
+Test loss: 0.0007, topk_acc: 0.7654, topk_don: 0.7747, auprc_acc: 0.8546, auprc_don: 0.8652
+Epoch time: 9954.73 seconds
+Epoch 20/100
+Val loss: 0.0005, topk_acc: 0.7626, topk_don: 0.7775, auprc_acc: 0.8494, auprc_don: 0.8635
+Test loss: 0.0007, topk_acc: 0.7685, topk_don: 0.7786, auprc_acc: 0.8567, auprc_don: 0.8673
+Best model updated at epoch 20 with val_loss: 0.0005
+Epoch time: 9887.79 seconds
+Epoch 21/100
+Val loss: 0.0006, topk_acc: 0.7579, topk_don: 0.7727, auprc_acc: 0.8449, auprc_don: 0.8590
+Test loss: 0.0007, topk_acc: 0.7653, topk_don: 0.7744, auprc_acc: 0.8535, auprc_don: 0.8643
+Epoch time: 9747.03 seconds
+Epoch 22/100
+Val loss: 0.0006, topk_acc: 0.7577, topk_don: 0.7728, auprc_acc: 0.8451, auprc_don: 0.8603
+Test loss: 0.0007, topk_acc: 0.7651, topk_don: 0.7762, auprc_acc: 0.8543, auprc_don: 0.8653
+Epoch time: 9902.17 seconds
+Epoch 23/100
+Val loss: 0.0006, topk_acc: 0.7629, topk_don: 0.7784, auprc_acc: 0.8497, auprc_don: 0.8627
+Test loss: 0.0008, topk_acc: 0.7693, topk_don: 0.7786, auprc_acc: 0.8561, auprc_don: 0.8659
+Epoch time: 9756.85 seconds
+Epoch 24/100
+Val loss: 0.0006, topk_acc: 0.7633, topk_don: 0.7782, auprc_acc: 0.8493, auprc_don: 0.8627
+Test loss: 0.0008, topk_acc: 0.7697, topk_don: 0.7780, auprc_acc: 0.8553, auprc_don: 0.8653
+Epoch time: 9874.86 seconds
+Epoch 25/100
+Val loss: 0.0005, topk_acc: 0.7618, topk_don: 0.7771, auprc_acc: 0.8484, auprc_don: 0.8630
+Test loss: 0.0007, topk_acc: 0.7686, topk_don: 0.7778, auprc_acc: 0.8569, auprc_don: 0.8672
+Epoch time: 9820.58 seconds
+Epoch 26/100
+Val loss: 0.0005, topk_acc: 0.7626, topk_don: 0.7754, auprc_acc: 0.8492, auprc_don: 0.8627
+Test loss: 0.0007, topk_acc: 0.7680, topk_don: 0.7765, auprc_acc: 0.8560, auprc_don: 0.8662
+Epoch time: 9969.81 seconds
+Epoch 27/100
+Val loss: 0.0005, topk_acc: 0.7610, topk_don: 0.7763, auprc_acc: 0.8486, auprc_don: 0.8625
+Test loss: 0.0007, topk_acc: 0.7658, topk_don: 0.7780, auprc_acc: 0.8544, auprc_don: 0.8660
+Epoch time: 9890.44 seconds
+Epoch 28/100
+Val loss: 0.0006, topk_acc: 0.7564, topk_don: 0.7719, auprc_acc: 0.8439, auprc_don: 0.8582
+Test loss: 0.0007, topk_acc: 0.7654, topk_don: 0.7737, auprc_acc: 0.8536, auprc_don: 0.8642
+Epoch time: 10034.45 seconds
+Epoch 29/100
+Val loss: 0.0006, topk_acc: 0.7579, topk_don: 0.7719, auprc_acc: 0.8443, auprc_don: 0.8589
+Test loss: 0.0007, topk_acc: 0.7656, topk_don: 0.7745, auprc_acc: 0.8534, auprc_don: 0.8641
+Epoch time: 11358.49 seconds
+Epoch 30/100
+Val loss: 0.0005, topk_acc: 0.7605, topk_don: 0.7754, auprc_acc: 0.8483, auprc_don: 0.8611
+Test loss: 0.0007, topk_acc: 0.7658, topk_don: 0.7769, auprc_acc: 0.8541, auprc_don: 0.8640
+Epoch time: 11066.22 seconds
+Epoch 31/100
+Val loss: 0.0006, topk_acc: 0.7610, topk_don: 0.7759, auprc_acc: 0.8481, auprc_don: 0.8610
+Test loss: 0.0007, topk_acc: 0.7670, topk_don: 0.7765, auprc_acc: 0.8554, auprc_don: 0.8649
+Epoch time: 11324.97 seconds
+Epoch 32/100
+Val loss: 0.0005, topk_acc: 0.7598, topk_don: 0.7747, auprc_acc: 0.8460, auprc_don: 0.8606
+Test loss: 0.0007, topk_acc: 0.7657, topk_don: 0.7755, auprc_acc: 0.8542, auprc_don: 0.8647
+Epoch time: 11254.70 seconds
+Epoch 33/100
+Val loss: 0.0005, topk_acc: 0.7609, topk_don: 0.7763, auprc_acc: 0.8487, auprc_don: 0.8621
+Test loss: 0.0007, topk_acc: 0.7669, topk_don: 0.7761, auprc_acc: 0.8544, auprc_don: 0.8655
+Epoch time: 11283.21 seconds
+Epoch 34/100
+Val loss: 0.0006, topk_acc: 0.7568, topk_don: 0.7711, auprc_acc: 0.8428, auprc_don: 0.8561
+Test loss: 0.0007, topk_acc: 0.7634, topk_don: 0.7732, auprc_acc: 0.8518, auprc_don: 0.8622
+Epoch time: 11417.54 seconds
+Epoch 35/100
+Val loss: 0.0006, topk_acc: 0.7611, topk_don: 0.7744, auprc_acc: 0.8466, auprc_don: 0.8596
+Test loss: 0.0008, topk_acc: 0.7663, topk_don: 0.7757, auprc_acc: 0.8541, auprc_don: 0.8636
+Epoch time: 11278.04 seconds
+Epoch 36/100
+Val loss: 0.0005, topk_acc: 0.7622, topk_don: 0.7755, auprc_acc: 0.8489, auprc_don: 0.8622
+Test loss: 0.0007, topk_acc: 0.7676, topk_don: 0.7765, auprc_acc: 0.8553, auprc_don: 0.8656
+Epoch time: 11374.83 seconds
+Epoch 37/100
+Val loss: 0.0005, topk_acc: 0.7606, topk_don: 0.7756, auprc_acc: 0.8480, auprc_don: 0.8611
+Test loss: 0.0007, topk_acc: 0.7671, topk_don: 0.7748, auprc_acc: 0.8540, auprc_don: 0.8637
+Epoch time: 11354.65 seconds
+Epoch 38/100
+Val loss: 0.0005, topk_acc: 0.7616, topk_don: 0.7740, auprc_acc: 0.8487, auprc_don: 0.8613
+Test loss: 0.0007, topk_acc: 0.7674, topk_don: 0.7762, auprc_acc: 0.8547, auprc_don: 0.8647
+Epoch time: 11332.23 seconds
+Epoch 39/100
+Val loss: 0.0005, topk_acc: 0.7610, topk_don: 0.7745, auprc_acc: 0.8475, auprc_don: 0.8604
+Test loss: 0.0007, topk_acc: 0.7668, topk_don: 0.7750, auprc_acc: 0.8534, auprc_don: 0.8630
+Epoch time: 11403.24 seconds
+Epoch 40/100
+Val loss: 0.0006, topk_acc: 0.7526, topk_don: 0.7644, auprc_acc: 0.8380, auprc_don: 0.8505
+Test loss: 0.0007, topk_acc: 0.7604, topk_don: 0.7686, auprc_acc: 0.8472, auprc_don: 0.8576
+Epoch time: 11432.78 seconds
+Epoch 41/100
+Val loss: 0.0005, topk_acc: 0.7612, topk_don: 0.7746, auprc_acc: 0.8478, auprc_don: 0.8610
+Test loss: 0.0007, topk_acc: 0.7683, topk_don: 0.7745, auprc_acc: 0.8549, auprc_don: 0.8640
+Epoch time: 11471.62 seconds
+Epoch 42/100
+Val loss: 0.0007, topk_acc: 0.7548, topk_don: 0.7684, auprc_acc: 0.8401, auprc_don: 0.8536
+Test loss: 0.0008, topk_acc: 0.7585, topk_don: 0.7674, auprc_acc: 0.8451, auprc_don: 0.8544
+Epoch time: 11181.28 seconds
+Epoch 43/100
+Val loss: 0.0006, topk_acc: 0.7604, topk_don: 0.7720, auprc_acc: 0.8450, auprc_don: 0.8576
+Test loss: 0.0007, topk_acc: 0.7642, topk_don: 0.7732, auprc_acc: 0.8518, auprc_don: 0.8616
+Epoch time: 11402.98 seconds
+Epoch 44/100
+Val loss: 0.0006, topk_acc: 0.7490, topk_don: 0.7611, auprc_acc: 0.8320, auprc_don: 0.8440
+Test loss: 0.0007, topk_acc: 0.7544, topk_don: 0.7640, auprc_acc: 0.8404, auprc_don: 0.8511
+Epoch time: 11151.20 seconds
+Epoch 45/100
+Val loss: 0.0006, topk_acc: 0.7557, topk_don: 0.7683, auprc_acc: 0.8419, auprc_don: 0.8551
+Test loss: 0.0007, topk_acc: 0.7622, topk_don: 0.7703, auprc_acc: 0.8508, auprc_don: 0.8608
+Epoch time: 6099.66 seconds
+Epoch 46/100
+Val loss: 0.0006, topk_acc: 0.7578, topk_don: 0.7724, auprc_acc: 0.8447, auprc_don: 0.8577
+Test loss: 0.0007, topk_acc: 0.7653, topk_don: 0.7723, auprc_acc: 0.8528, auprc_don: 0.8622
+Epoch time: 6190.33 seconds
+Epoch 47/100
+Val loss: 0.0006, topk_acc: 0.7614, topk_don: 0.7740, auprc_acc: 0.8467, auprc_don: 0.8592
+Test loss: 0.0008, topk_acc: 0.7652, topk_don: 0.7756, auprc_acc: 0.8523, auprc_don: 0.8618
+Epoch time: 6093.02 seconds
+Epoch 48/100
+Val loss: 0.0006, topk_acc: 0.7576, topk_don: 0.7716, auprc_acc: 0.8438, auprc_don: 0.8581
+Test loss: 0.0007, topk_acc: 0.7638, topk_don: 0.7726, auprc_acc: 0.8521, auprc_don: 0.8624
+Epoch time: 6063.38 seconds
+Epoch 49/100
+Val loss: 0.0006, topk_acc: 0.7570, topk_don: 0.7711, auprc_acc: 0.8426, auprc_don: 0.8578
+Test loss: 0.0007, topk_acc: 0.7631, topk_don: 0.7726, auprc_acc: 0.8509, auprc_don: 0.8626
+Epoch time: 6062.92 seconds
+Epoch 50/100
+Val loss: 0.0006, topk_acc: 0.7570, topk_don: 0.7694, auprc_acc: 0.8431, auprc_don: 0.8554
+Test loss: 0.0007, topk_acc: 0.7625, topk_don: 0.7729, auprc_acc: 0.8509, auprc_don: 0.8609
+Epoch time: 6003.74 seconds
+Epoch 51/100
+Val loss: 0.0006, topk_acc: 0.7579, topk_don: 0.7713, auprc_acc: 0.8447, auprc_don: 0.8586
+Test loss: 0.0007, topk_acc: 0.7642, topk_don: 0.7731, auprc_acc: 0.8522, auprc_don: 0.8626
+Epoch time: 6056.25 seconds
+Epoch 52/100
+Val loss: 0.0006, topk_acc: 0.7592, topk_don: 0.7737, auprc_acc: 0.8460, auprc_don: 0.8595
+Test loss: 0.0007, topk_acc: 0.7647, topk_don: 0.7748, auprc_acc: 0.8514, auprc_don: 0.8630
+Epoch time: 6044.43 seconds
+Epoch 53/100
+Val loss: 0.0006, topk_acc: 0.7585, topk_don: 0.7728, auprc_acc: 0.8454, auprc_don: 0.8585
+Test loss: 0.0007, topk_acc: 0.7656, topk_don: 0.7730, auprc_acc: 0.8511, auprc_don: 0.8620
+Epoch time: 6006.04 seconds
+Epoch 54/100
+Val loss: 0.0006, topk_acc: 0.7572, topk_don: 0.7712, auprc_acc: 0.8434, auprc_don: 0.8574
+Test loss: 0.0007, topk_acc: 0.7645, topk_don: 0.7742, auprc_acc: 0.8517, auprc_don: 0.8624
+Epoch time: 6157.35 seconds
+Epoch 55/100
+Val loss: 0.0006, topk_acc: 0.7597, topk_don: 0.7746, auprc_acc: 0.8460, auprc_don: 0.8585
+Test loss: 0.0008, topk_acc: 0.7659, topk_don: 0.7741, auprc_acc: 0.8521, auprc_don: 0.8617
+Epoch time: 6117.20 seconds
+Epoch 56/100
+Val loss: 0.0006, topk_acc: 0.7598, topk_don: 0.7730, auprc_acc: 0.8461, auprc_don: 0.8583
+Test loss: 0.0007, topk_acc: 0.7651, topk_don: 0.7728, auprc_acc: 0.8516, auprc_don: 0.8616
+Epoch time: 6086.61 seconds
+Epoch 57/100
+Val loss: 0.0006, topk_acc: 0.7582, topk_don: 0.7706, auprc_acc: 0.8424, auprc_don: 0.8556
+Test loss: 0.0007, topk_acc: 0.7625, topk_don: 0.7725, auprc_acc: 0.8497, auprc_don: 0.8602
+Epoch time: 6135.92 seconds
+Epoch 58/100
+Val loss: 0.0006, topk_acc: 0.7583, topk_don: 0.7727, auprc_acc: 0.8445, auprc_don: 0.8577
+Test loss: 0.0008, topk_acc: 0.7631, topk_don: 0.7744, auprc_acc: 0.8498, auprc_don: 0.8597
+Epoch time: 6578.83 seconds
+Epoch 59/100
+Val loss: 0.0006, topk_acc: 0.7543, topk_don: 0.7675, auprc_acc: 0.8398, auprc_don: 0.8537
+Test loss: 0.0007, topk_acc: 0.7611, topk_don: 0.7690, auprc_acc: 0.8489, auprc_don: 0.8592
+Epoch time: 10363.43 seconds
+Epoch 60/100
+Val loss: 0.0006, topk_acc: 0.7584, topk_don: 0.7728, auprc_acc: 0.8433, auprc_don: 0.8577
+Test loss: 0.0007, topk_acc: 0.7630, topk_don: 0.7736, auprc_acc: 0.8506, auprc_don: 0.8619
+Epoch time: 10507.28 seconds
+Epoch 61/100
+Val loss: 0.0006, topk_acc: 0.7561, topk_don: 0.7688, auprc_acc: 0.8413, auprc_don: 0.8550
+Test loss: 0.0007, topk_acc: 0.7621, topk_don: 0.7721, auprc_acc: 0.8491, auprc_don: 0.8598
+Epoch time: 10320.72 seconds
+Epoch 62/100
+Val loss: 0.0006, topk_acc: 0.7575, topk_don: 0.7717, auprc_acc: 0.8437, auprc_don: 0.8568
+Test loss: 0.0007, topk_acc: 0.7627, topk_don: 0.7718, auprc_acc: 0.8489, auprc_don: 0.8594
+Epoch time: 10218.24 seconds
+Epoch 63/100
+Val loss: 0.0006, topk_acc: 0.7513, topk_don: 0.7643, auprc_acc: 0.8353, auprc_don: 0.8493
+Test loss: 0.0007, topk_acc: 0.7586, topk_don: 0.7665, auprc_acc: 0.8450, auprc_don: 0.8556
+Epoch time: 10200.26 seconds
+Epoch 64/100
+Val loss: 0.0006, topk_acc: 0.7571, topk_don: 0.7711, auprc_acc: 0.8426, auprc_don: 0.8551
+Test loss: 0.0007, topk_acc: 0.7612, topk_don: 0.7727, auprc_acc: 0.8486, auprc_don: 0.8593
+Epoch time: 9357.24 seconds
+Epoch 65/100
+Val loss: 0.0006, topk_acc: 0.7529, topk_don: 0.7655, auprc_acc: 0.8375, auprc_don: 0.8517
+Test loss: 0.0007, topk_acc: 0.7593, topk_don: 0.7688, auprc_acc: 0.8465, auprc_don: 0.8574
+Epoch time: 8624.24 seconds
+Epoch 66/100
+Val loss: 0.0006, topk_acc: 0.7568, topk_don: 0.7726, auprc_acc: 0.8430, auprc_don: 0.8569
+Test loss: 0.0007, topk_acc: 0.7632, topk_don: 0.7735, auprc_acc: 0.8487, auprc_don: 0.8598
+Epoch time: 8704.89 seconds
+Epoch 67/100
+Val loss: 0.0006, topk_acc: 0.7563, topk_don: 0.7685, auprc_acc: 0.8404, auprc_don: 0.8538
+Test loss: 0.0007, topk_acc: 0.7621, topk_don: 0.7713, auprc_acc: 0.8488, auprc_don: 0.8594
+Epoch time: 8585.51 seconds
+Epoch 68/100
+Val loss: 0.0006, topk_acc: 0.7580, topk_don: 0.7721, auprc_acc: 0.8440, auprc_don: 0.8569
+Test loss: 0.0007, topk_acc: 0.7639, topk_don: 0.7735, auprc_acc: 0.8486, auprc_don: 0.8599
+Epoch time: 8562.14 seconds
+Epoch 69/100
+Val loss: 0.0006, topk_acc: 0.7526, topk_don: 0.7651, auprc_acc: 0.8376, auprc_don: 0.8506
+Test loss: 0.0007, topk_acc: 0.7584, topk_don: 0.7666, auprc_acc: 0.8458, auprc_don: 0.8561
+Epoch time: 8554.97 seconds
+Epoch 70/100
+Val loss: 0.0006, topk_acc: 0.7572, topk_don: 0.7693, auprc_acc: 0.8421, auprc_don: 0.8554
+Test loss: 0.0007, topk_acc: 0.7627, topk_don: 0.7721, auprc_acc: 0.8493, auprc_don: 0.8601
+Epoch time: 8848.80 seconds
+Epoch 71/100
+Val loss: 0.0006, topk_acc: 0.7522, topk_don: 0.7648, auprc_acc: 0.8364, auprc_don: 0.8497
+Test loss: 0.0007, topk_acc: 0.7583, topk_don: 0.7679, auprc_acc: 0.8445, auprc_don: 0.8553
+Epoch time: 8797.04 seconds
+Epoch 72/100
+Val loss: 0.0006, topk_acc: 0.7565, topk_don: 0.7702, auprc_acc: 0.8413, auprc_don: 0.8552
+Test loss: 0.0007, topk_acc: 0.7618, topk_don: 0.7722, auprc_acc: 0.8493, auprc_don: 0.8599
+Epoch time: 8681.77 seconds
+Epoch 73/100
+Val loss: 0.0006, topk_acc: 0.7537, topk_don: 0.7678, auprc_acc: 0.8392, auprc_don: 0.8531
+Test loss: 0.0007, topk_acc: 0.7608, topk_don: 0.7695, auprc_acc: 0.8474, auprc_don: 0.8579
+Epoch time: 8563.73 seconds
+Epoch 74/100
+Val loss: 0.0006, topk_acc: 0.7555, topk_don: 0.7703, auprc_acc: 0.8407, auprc_don: 0.8540
+Test loss: 0.0007, topk_acc: 0.7607, topk_don: 0.7710, auprc_acc: 0.8481, auprc_don: 0.8591
+Epoch time: 8538.47 seconds
+Epoch 75/100
+Val loss: 0.0006, topk_acc: 0.7559, topk_don: 0.7698, auprc_acc: 0.8414, auprc_don: 0.8556
+Test loss: 0.0007, topk_acc: 0.7625, topk_don: 0.7723, auprc_acc: 0.8495, auprc_don: 0.8603
+Epoch time: 8782.18 seconds
+Epoch 76/100
+Val loss: 0.0006, topk_acc: 0.7558, topk_don: 0.7697, auprc_acc: 0.8417, auprc_don: 0.8557
+Test loss: 0.0007, topk_acc: 0.7633, topk_don: 0.7720, auprc_acc: 0.8494, auprc_don: 0.8599
+Epoch time: 8810.20 seconds
+Epoch 77/100
+Val loss: 0.0006, topk_acc: 0.7576, topk_don: 0.7711, auprc_acc: 0.8427, auprc_don: 0.8566
+Test loss: 0.0007, topk_acc: 0.7624, topk_don: 0.7731, auprc_acc: 0.8495, auprc_don: 0.8608
+Epoch time: 8736.94 seconds
+Epoch 78/100
+Val loss: 0.0006, topk_acc: 0.7545, topk_don: 0.7681, auprc_acc: 0.8392, auprc_don: 0.8524
+Test loss: 0.0007, topk_acc: 0.7605, topk_don: 0.7700, auprc_acc: 0.8473, auprc_don: 0.8574
+Epoch time: 8523.55 seconds
+Epoch 79/100
+Val loss: 0.0006, topk_acc: 0.7548, topk_don: 0.7682, auprc_acc: 0.8403, auprc_don: 0.8538
+Test loss: 0.0007, topk_acc: 0.7619, topk_don: 0.7697, auprc_acc: 0.8478, auprc_don: 0.8583
+Epoch time: 11157.49 seconds
+Epoch 80/100
+Val loss: 0.0006, topk_acc: 0.7555, topk_don: 0.7712, auprc_acc: 0.8421, auprc_don: 0.8549
+Test loss: 0.0007, topk_acc: 0.7620, topk_don: 0.7703, auprc_acc: 0.8469, auprc_don: 0.8573
+Epoch time: 11910.04 seconds
+Epoch 81/100
+Val loss: 0.0006, topk_acc: 0.7580, topk_don: 0.7692, auprc_acc: 0.8425, auprc_don: 0.8544
+Test loss: 0.0007, topk_acc: 0.7614, topk_don: 0.7715, auprc_acc: 0.8472, auprc_don: 0.8573
+Epoch time: 10786.75 seconds
+Epoch 82/100
+Val loss: 0.0006, topk_acc: 0.7563, topk_don: 0.7682, auprc_acc: 0.8407, auprc_don: 0.8537
+Test loss: 0.0007, topk_acc: 0.7632, topk_don: 0.7703, auprc_acc: 0.8479, auprc_don: 0.8578
+Epoch time: 10425.48 seconds
+Epoch 83/100
+Val loss: 0.0006, topk_acc: 0.7504, topk_don: 0.7635, auprc_acc: 0.8349, auprc_don: 0.8483
+Test loss: 0.0007, topk_acc: 0.7576, topk_don: 0.7661, auprc_acc: 0.8434, auprc_don: 0.8539
+Epoch time: 10421.36 seconds
+Epoch 84/100
+Val loss: 0.0006, topk_acc: 0.7571, topk_don: 0.7697, auprc_acc: 0.8417, auprc_don: 0.8544
+Test loss: 0.0007, topk_acc: 0.7609, topk_don: 0.7713, auprc_acc: 0.8462, auprc_don: 0.8576
+Epoch time: 10219.49 seconds
+Epoch 85/100
+Val loss: 0.0006, topk_acc: 0.7553, topk_don: 0.7678, auprc_acc: 0.8396, auprc_don: 0.8532
+Test loss: 0.0007, topk_acc: 0.7615, topk_don: 0.7690, auprc_acc: 0.8471, auprc_don: 0.8577
+Epoch time: 10238.94 seconds
+Epoch 86/100
+Val loss: 0.0006, topk_acc: 0.7530, topk_don: 0.7671, auprc_acc: 0.8381, auprc_don: 0.8521
+Test loss: 0.0007, topk_acc: 0.7596, topk_don: 0.7688, auprc_acc: 0.8467, auprc_don: 0.8571
+Epoch time: 8574.33 seconds
+Epoch 87/100
+Val loss: 0.0006, topk_acc: 0.7566, topk_don: 0.7677, auprc_acc: 0.8392, auprc_don: 0.8511
+Test loss: 0.0007, topk_acc: 0.7591, topk_don: 0.7684, auprc_acc: 0.8446, auprc_don: 0.8549
+Epoch time: 8622.95 seconds
+Epoch 88/100
+Val loss: 0.0006, topk_acc: 0.7541, topk_don: 0.7676, auprc_acc: 0.8400, auprc_don: 0.8520
+Test loss: 0.0007, topk_acc: 0.7591, topk_don: 0.7687, auprc_acc: 0.8442, auprc_don: 0.8544
+Epoch time: 8576.06 seconds
+Epoch 89/100
+Val loss: 0.0006, topk_acc: 0.7535, topk_don: 0.7654, auprc_acc: 0.8379, auprc_don: 0.8509
+Test loss: 0.0007, topk_acc: 0.7589, topk_don: 0.7668, auprc_acc: 0.8444, auprc_don: 0.8548
+Epoch time: 8701.64 seconds
+Epoch 90/100
+Val loss: 0.0006, topk_acc: 0.7547, topk_don: 0.7677, auprc_acc: 0.8394, auprc_don: 0.8527
+Test loss: 0.0007, topk_acc: 0.7586, topk_don: 0.7686, auprc_acc: 0.8439, auprc_don: 0.8549
+Epoch time: 8742.52 seconds
+Epoch 91/100
+Val loss: 0.0006, topk_acc: 0.7523, topk_don: 0.7659, auprc_acc: 0.8366, auprc_don: 0.8503
+Test loss: 0.0007, topk_acc: 0.7567, topk_don: 0.7679, auprc_acc: 0.8429, auprc_don: 0.8544
+Epoch time: 8593.58 seconds
+Epoch 92/100
+Val loss: 0.0006, topk_acc: 0.7550, topk_don: 0.7663, auprc_acc: 0.8376, auprc_don: 0.8501
+Test loss: 0.0007, topk_acc: 0.7571, topk_don: 0.7677, auprc_acc: 0.8436, auprc_don: 0.8548
+Epoch time: 8628.12 seconds
+Epoch 93/100
+Val loss: 0.0006, topk_acc: 0.7544, topk_don: 0.7676, auprc_acc: 0.8391, auprc_don: 0.8517
+Test loss: 0.0007, topk_acc: 0.7591, topk_don: 0.7693, auprc_acc: 0.8443, auprc_don: 0.8555
+Epoch time: 8590.48 seconds
+Epoch 94/100
+Val loss: 0.0006, topk_acc: 0.7525, topk_don: 0.7651, auprc_acc: 0.8346, auprc_don: 0.8468
+Test loss: 0.0008, topk_acc: 0.7552, topk_don: 0.7651, auprc_acc: 0.8389, auprc_don: 0.8503
+Epoch time: 8586.31 seconds
+Epoch 95/100
+Val loss: 0.0006, topk_acc: 0.7524, topk_don: 0.7666, auprc_acc: 0.8379, auprc_don: 0.8509
+Test loss: 0.0007, topk_acc: 0.7582, topk_don: 0.7678, auprc_acc: 0.8432, auprc_don: 0.8541
+Epoch time: 8695.65 seconds
+Epoch 96/100
+Val loss: 0.0006, topk_acc: 0.7507, topk_don: 0.7640, auprc_acc: 0.8358, auprc_don: 0.8485
+Test loss: 0.0007, topk_acc: 0.7564, topk_don: 0.7670, auprc_acc: 0.8428, auprc_don: 0.8538
+Epoch time: 8554.27 seconds
+Epoch 97/100
+Val loss: 0.0006, topk_acc: 0.7514, topk_don: 0.7636, auprc_acc: 0.8353, auprc_don: 0.8492
+Test loss: 0.0007, topk_acc: 0.7572, topk_don: 0.7665, auprc_acc: 0.8427, auprc_don: 0.8537
+Epoch time: 8573.50 seconds
+Epoch 98/100
+Val loss: 0.0006, topk_acc: 0.7538, topk_don: 0.7673, auprc_acc: 0.8376, auprc_don: 0.8509
+Test loss: 0.0007, topk_acc: 0.7579, topk_don: 0.7670, auprc_acc: 0.8424, auprc_don: 0.8536
+Epoch time: 8563.95 seconds
+Epoch 99/100
+Val loss: 0.0006, topk_acc: 0.7542, topk_don: 0.7678, auprc_acc: 0.8394, auprc_don: 0.8529
+Test loss: 0.0007, topk_acc: 0.7606, topk_don: 0.7690, auprc_acc: 0.8462, auprc_don: 0.8572
+Epoch time: 8587.22 seconds
+Epoch 100/100
+Val loss: 0.0006, topk_acc: 0.7528, topk_don: 0.7662, auprc_acc: 0.8381, auprc_don: 0.8508
+Test loss: 0.0007, topk_acc: 0.7578, topk_don: 0.7674, auprc_acc: 0.8425, auprc_don: 0.8531
+Epoch time: 8751.15 seconds
